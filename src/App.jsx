@@ -173,7 +173,7 @@ const webProjects = [
     ],
     summary:
       "A Flask-based recommendation system that predicts the best gym for a user based on their goals, budget, and preferences. Fully deployed on Render.",
-    github: "https://github.com/YOUR_REPO_LINK",  // if available
+    github: "https://github.com/gundlapally02/flask-gym-app",  // if available
     live: "https://flask-gym-app-1.onrender.com"
   }
 ];
